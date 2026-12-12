@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/QuantumShield.Cli/QuantumShield.Cli.csproj" />
+    <Project Path="src/QuantumShield.Core/QuantumShield.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/QuantumShield.Tests/QuantumShield.Tests.csproj" />
+  </Folder>
+</Solution>
