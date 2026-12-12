@@ -15,7 +15,7 @@ QuantumShield is an early-stage open-source research project built in C# (.NET) 
 
 ## Quick start
 
-Requires the .NET SDK (11.0 or later). From the repository root:
+Requires the .NET SDK (10.0 or later). From the repository root:
 
 ```powershell
 dotnet build

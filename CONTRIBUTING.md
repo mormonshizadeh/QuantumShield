@@ -4,7 +4,7 @@ Thanks for helping improve QuantumShield. The project is experimental, so clear 
 
 ## Development setup
 
-Install the .NET SDK (11.0 or later), then:
+Install the .NET SDK (10.0 or later), then:
 
 ```powershell
 dotnet build
