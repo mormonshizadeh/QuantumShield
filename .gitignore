@@ -8,3 +8,6 @@ coverage/
 *.nupkg
 .DS_Store
 Thumbs.db
+
+# Local personal notes (not published)
+private/
